@@ -208,6 +208,21 @@
   .ds-note h4{font-size:15px;color:#fff}
   .ds-note p{margin-top:7px;font-size:13.5px;color:#a9c3b4;line-height:1.6}
 
+  /* ================= GALLERY ================= */
+  .gal{display:flex;flex-direction:column;gap:34px;margin-top:48px}
+  .shot{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--card);
+    box-shadow:0 34px 66px -34px rgba(17,38,27,.42);transition:transform .3s var(--ease),box-shadow .35s var(--ease)}
+  .shot:hover{transform:translateY(-5px);box-shadow:0 42px 80px -34px rgba(17,38,27,.5)}
+  .shot .bar{display:flex;align-items:center;gap:7px;padding:12px 16px;background:#EFEBE0;border-bottom:1px solid var(--line)}
+  .shot .bar i{width:11px;height:11px;border-radius:50%;background:#cfc9b8;display:inline-block}
+  .shot .bar i:nth-child(1){background:#E7857A}.shot .bar i:nth-child(2){background:#E7C46A}.shot .bar i:nth-child(3){background:#8BC49A}
+  .shot .bar span{margin-inline-start:10px;font-family:var(--mono);font-size:12px;color:#9a917c}
+  .shot img{display:block;width:100%;height:auto}
+  .shot .cap{padding:16px 22px;display:flex;align-items:baseline;gap:11px;border-top:1px solid var(--line-soft)}
+  .shot .cap b{font-size:15.5px;letter-spacing:-.01em;flex:none}
+  .shot .cap span{font-size:13.5px;color:var(--ink-2);line-height:1.5}
+  @media(max-width:920px){.shot .cap{flex-direction:column;gap:3px}}
+
   /* ================= FOOTER ================= */
   .foot{background:var(--ink);color:#cfe6d8;text-align:center;padding-block:72px;position:relative;overflow:hidden}
   .foot .fmark{font-size:38px;font-weight:900;letter-spacing:-.045em;color:#fff}
@@ -475,6 +490,24 @@ theme/
         <div class="ds-note rv"><h4>Glassmorphism</h4><p>Layered blur, hairline borders and light sheen across cards, header and overlays.</p></div>
         <div class="ds-note rv"><h4>Uniform geometry</h4><p>Product cards keep identical height, image framing and rhythm — whatever the content.</p></div>
         <div class="ds-note rv"><h4>Considered motion</h4><p>Aurora gradients, Ken‑Burns hero, reveal‑on‑scroll — all behind <span style="font-family:var(--mono);font-size:12px">prefers-reduced-motion</span>.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY ============ -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head rv">
+        <span class="eyebrow">The real thing</span>
+        <h2>Screens from the live store.</h2>
+        <p class="lead">Not mockups — actual captures from production. Fresh produce sold by the kilo, curated baskets, uniform spec sheets, and RTL faceted filtering.</p>
+      </div>
+      <div class="gal">
+        <figure class="shot rv"><div class="bar"><i></i><i></i><i></i><span>homepage</span></div><img src="screenshots/01-homepage-hero.png" alt="Homepage — aurora hero, glass header, trust bar" loading="lazy"><figcaption class="cap"><b>🏠 Homepage</b><span>Aurora hero, sticky glass header, live trust bar and value props.</span></figcaption></figure>
+        <figure class="shot rv"><div class="bar"><i></i><i></i><i></i><span>product · sell‑by‑weight</span></div><img src="screenshots/02-fresh-by-weight.png" alt="Sell-by-weight selector with live slider and total" loading="lazy"><figcaption class="cap"><b>⚖️ Sell‑by‑Weight</b><span>Dietary badges, price/kg, live ½‑kg slider, preset weights, real‑time total.</span></figcaption></figure>
+        <figure class="shot rv"><div class="bar"><i></i><i></i><i></i><span>homepage · smart baskets</span></div><img src="screenshots/03-ready-baskets.png" alt="Smart ready-baskets with quantity steppers" loading="lazy"><figcaption class="cap"><b>🧺 Ready‑Baskets</b><span>Curated bundles with per‑item steppers and one‑tap bulk add.</span></figcaption></figure>
+        <figure class="shot rv"><div class="bar"><i></i><i></i><i></i><span>product · spec sheet</span></div><img src="screenshots/04-product-spec.png" alt="Uniform product spec sheet with nutrition table" loading="lazy"><figcaption class="cap"><b>📋 Product Spec</b><span>Full nutrition table, ingredients &amp; allergens, provenance — one uniform template.</span></figcaption></figure>
+        <figure class="shot rv"><div class="bar"><i></i><i></i><i></i><span>category · filter</span></div><img src="screenshots/05-filter.png" alt="RTL faceted product filter sidebar" loading="lazy"><figcaption class="cap"><b>🔎 Faceted Filter</b><span>Department nav, price‑range slider, stock &amp; sale toggles — RTL, server‑rendered.</span></figcaption></figure>
       </div>
     </div>
   </section>
